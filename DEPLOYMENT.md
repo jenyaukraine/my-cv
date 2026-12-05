@@ -37,7 +37,9 @@ Node 24, built-in HTTP and SQLite; no third-party runtime packages. The applicat
 
 Details are retained for up to 90 days; lifetime page-load total is preserved separately. The application does not store raw IP addresses, full referrer URLs or account identities. Do Not Track disables event submission. Add `?preview=1` during QA to avoid creating visits. Counts can be affected by blockers and automated clients.
 
-The admin dashboard also edits the existing summary paragraph and work-format line in English and German. All other CV sections and PDF files remain maintained in Git. GitHub Pages fetches profile overrides and analytics from the server over restricted CORS; if the API is unavailable the original CV text remains and counters show an unavailable state.
+The admin dashboard also edits the existing summary paragraph and work-format line in English and German. All other CV sections and PDF files remain maintained in Git. GitHub Pages fetches profile overrides and analytics from the server over restricted CORS. If the API is unavailable, the static CV text stays visible and the counters show an unavailable state.
+
+Keep the EN and DE summary and availability fields in the HTML in sync with in-repository profile-defaults.json. The server overlays any existing SQLite profile edits on those defaults. After deployment, check both languages at /api/profile on the canonical host and at /cv/api/profile on the fallback host. If an existing override still returns the previous copy, update the affected language in the admin dashboard using the corresponding values in profile-defaults.json.
 
 Campaign example: `https://inkora.at/cv/?utm_source=linkedin&utm_campaign=php-roles`.
 

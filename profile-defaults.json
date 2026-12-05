@@ -1,10 +1,10 @@
 {
   "en": {
-    "intro": "Full-stack engineer with more than 10 years of commercial PHP experience across the Laravel, Lumen and Symfony ecosystems, including Symfony microframework work. I also build with Vue.js, JavaScript and TypeScript, modernising web products, APIs and databases. I use AI tools across research, implementation and review, and can contribute as a developer or take technical ownership of a team and its architecture.",
-    "availability": "Full-time or contract"
+    "intro": "Hands-on PHP engineer with around 15 years in technology, including around 10 years of commercial PHP and 3+ years with Symfony. I refactor production Laravel platforms, build APIs and data models, and take Vue and TypeScript features through release. At TCB I modernized a multi-tenant media platform for hotels and resellers that served thousands of connected devices.",
+    "availability": "Full-time or Ukrainian B2B (FOP)"
   },
   "de": {
-    "intro": "Full-Stack-Entwickler mit mehr als zehn Jahren kommerzieller PHP-Erfahrung im Laravel-, Lumen- und Symfony-Umfeld, einschließlich Arbeit mit einem Symfony-Microframework. Ich entwickle mit Vue.js, JavaScript und TypeScript und modernisiere Webanwendungen, APIs und Datenbanken. KI-Werkzeuge nutze ich für Recherche, Implementierung und Code-Reviews. Ich arbeite als Entwickler und übernehme bei Bedarf technische Verantwortung für Team und Architektur.",
-    "availability": "Vollzeit oder Vertrag"
+    "intro": "Praxisorientierter PHP-Entwickler mit rund 15 Jahren in der IT, davon rund 10 Jahre in der kommerziellen PHP-Entwicklung und mindestens drei Jahre mit Symfony. Ich modernisiere Laravel-Plattformen im laufenden Betrieb, entwickle APIs und Datenmodelle und begleite Vue- und TypeScript-Funktionen bis zum Release. Bei TCB modernisierte ich eine mandantenfähige Medienplattform für Hotels und Wiederverkäufer, die Tausende vernetzte Geräte versorgte.",
+    "availability": "Vollzeit oder ukrainischer B2B-Vertrag (FOP)"
   }
 }
