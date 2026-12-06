@@ -1,10 +1,10 @@
 {
   "en": {
-    "intro": "Hands-on PHP engineer with around 15 years in technology, including around 10 years of commercial PHP and 3+ years with Symfony. I refactor production Laravel platforms, build APIs and data models, and take Vue and TypeScript features through release. At TCB I modernized a multi-tenant media platform for hotels and resellers that served thousands of connected devices.",
+    "intro": "Hands-on PHP engineer with around 15 years in technology, including around 10 years of commercial PHP and 3+ years with Symfony. I refactor production Laravel platforms, build APIs and data models, and take Vue and TypeScript features through release. I spent about seven years on TCB’s Digital Signage platform for hotels and resellers, covering Laravel, Vue and a fleet of thousands of connected devices.",
     "availability": "Full-time or Ukrainian B2B (FOP)"
   },
   "de": {
-    "intro": "Praxisorientierter PHP-Entwickler mit rund 15 Jahren in der IT, davon rund 10 Jahre in der kommerziellen PHP-Entwicklung und mindestens drei Jahre mit Symfony. Ich modernisiere Laravel-Plattformen im laufenden Betrieb, entwickle APIs und Datenmodelle und begleite Vue- und TypeScript-Funktionen bis zum Release. Bei TCB modernisierte ich eine mandantenfähige Medienplattform für Hotels und Wiederverkäufer, die Tausende vernetzte Geräte versorgte.",
+    "intro": "Praxisorientierter PHP-Entwickler mit rund 15 Jahren in der IT, davon rund 10 Jahre in der kommerziellen PHP-Entwicklung und mindestens drei Jahre mit Symfony. Ich modernisiere Laravel-Plattformen im laufenden Betrieb, entwickle APIs und Datenmodelle und begleite Vue- und TypeScript-Funktionen bis zum Release. Ich arbeitete rund sieben Jahre an der Digital Signage-Plattform von TCB für Hotels und Wiederverkäufer mit Laravel, Vue und mehreren Tausend vernetzten Geräten.",
     "availability": "Vollzeit oder ukrainischer B2B-Vertrag (FOP)"
   }
 }
